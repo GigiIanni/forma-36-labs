@@ -9,7 +9,7 @@ export const getInlineEntryCardStyles = () => {
     actions: css({
       display: 'flex',
       padding: 0,
-      marginLeft: tokens.spacingXs,
+      marginLeft: tokens.spacing2Xs,
       minHeight: 'auto',
     }),
     root: ({ status }: { status: InlineEntryCardProps['status'] }) => {
