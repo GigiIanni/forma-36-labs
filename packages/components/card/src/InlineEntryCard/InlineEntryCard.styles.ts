@@ -16,8 +16,8 @@ export const getInlineEntryCardStyles = () => {
       const statusColors = getEntityStatusStyles({ status });
 
       return css({
-        borderBottomLeftRadius: 0,
-        borderTopLeftRadius: 0,
+        borderRadius: tokens.borderRadiusSmall,
+        overflow: 'hidden',
         display: 'inline-flex',
         width: 'auto',
         verticalAlign: 'middle',
@@ -31,21 +31,21 @@ export const getInlineEntryCardStyles = () => {
         },
         '&::before': {
           backgroundColor: statusColors.color,
-          bottom: 0,
+          bottom: -1,
           content: '""',
           display: 'block',
-          left: 0,
+          left: -1,
           position: 'absolute',
-          top: 0,
-          width: tokens.spacing2Xs,
+          top: -1,
+          width: `calc(${tokens.spacing2Xs} + 1px)`,
         },
       });
     },
     skeleton: css({
       display: 'inline-flex',
       border: `1px solid ${tokens.gray300}`,
-      borderTopRightRadius: tokens.borderRadiusMedium,
-      borderBottomRightRadius: tokens.borderRadiusMedium,
+      borderTopRightRadius: tokens.borderRadiusSmall,
+      borderBottomRightRadius: tokens.borderRadiusSmall,
       padding: tokens.spacingXs,
     }),
   };
